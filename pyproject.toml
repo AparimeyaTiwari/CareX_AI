@@ -1,0 +1,22 @@
+[project]
+name = "agentic-post-discharge-care"
+version = "0.1.0"
+description = "Agentic AI for post-discharge care"
+requires-python = ">=3.10"
+
+dependencies = [
+  "fastapi",
+  "uvicorn",
+  "pydantic>=2.0",
+  "python-dotenv",
+  "langchain",
+  "langgraph",
+  "pymongo",
+  "qdrant-client",
+  "neo4j",
+  "httpx",
+  "tenacity"
+]
+
+[tool.uvicorn]
+factory = true
